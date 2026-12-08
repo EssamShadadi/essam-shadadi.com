@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/assets/img/essam-480.jpg">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Essam Shadadi","url":"https://essam-shadadi.com/","image":"https://essam-shadadi.com/assets/img/essam-960.jpg","jobTitle":"Information Management Coordinator","address":{"@type":"PostalAddress","addressLocality":"Homs","addressCountry":"SY"},"sameAs":["https://www.linkedin.com/in/essam-shadadi/","https://github.com/EssamShadadi"],"knowsLanguage":["ar","en"]}
+{"@context":"https://schema.org","@type":"Person","name":"Essam Shadadi","url":"https://essam-shadadi.com/","image":"https://essam-shadadi.com/assets/img/essam-960.jpg","jobTitle":"Information Management Coordinator","address":{"@type":"PostalAddress","addressLocality":"Homs","addressCountry":"SY"},"sameAs":["https://www.linkedin.com/in/essam-shadadi/","https://github.com/EssamShadadi"],"email":"mailto:me@essam-shadadi.com","knowsLanguage":["ar","en"]}
 </script>
 </head>
 <body>
@@ -269,16 +269,24 @@
 </section>
 
 <section class="band alt contact" id="contact" aria-labelledby="ct-h">
-  <div class="wrap reveal">
+  <div class="wrap reveal contact-grid">
+    <picture class="portrait-alt">
+      <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="/assets/img/essam-alt-dark-400.webp 400w, /assets/img/essam-alt-dark-600.webp 600w" sizes="(max-width: 680px) 280px, 360px">
+      <source type="image/webp" srcset="/assets/img/essam-alt-light-400.webp 400w, /assets/img/essam-alt-light-600.webp 600w" sizes="(max-width: 680px) 280px, 360px">
+      <img src="/assets/img/essam-alt-light-600.jpg" width="600" height="900" alt="Essam Shadadi" loading="lazy">
+    </picture>
+    <div>
     <h2 id="ct-h">Let's work together.</h2>
     <p class="lead">Open to information management, database and cloud operations roles. The fastest way to reach me is email.</p>
     <div class="cta">
-      <a class="email" href="mailto:essam.shadadi@gmail.com">essam.shadadi@gmail.com</a>
-      <button class="copy" type="button" data-copy="essam.shadadi@gmail.com" data-done="Copied">Copy</button>
+      <a class="email" href="mailto:me@essam-shadadi.com">me@essam-shadadi.com</a>
+      <button class="copy" type="button" data-copy="me@essam-shadadi.com" data-done="Copied">Copy</button>
     </div>
+    <p class="alt-email">Or: <a href="mailto:essam.shadadi@gmail.com">essam.shadadi@gmail.com</a></p>
     <div class="socials">
       <a class="link-arrow" href="https://www.linkedin.com/in/essam-shadadi/" rel="noopener">LinkedIn</a>
       <a class="link-arrow" href="https://github.com/EssamShadadi" rel="noopener">GitHub</a>
+    </div>
     </div>
   </div>
 </section>
